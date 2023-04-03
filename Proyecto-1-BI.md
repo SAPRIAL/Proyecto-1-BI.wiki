@@ -1,4 +1,4 @@
-## Entregables
+## Entregables Etapa 1
 ### Código
 https://github.com/SAPRIAL/Proyecto-1-BI/blob/main/Proyecto%201%20Etapa%201.ipynb
 ### Datos
