@@ -7,3 +7,12 @@ https://github.com/SAPRIAL/Proyecto-1-BI
 [https://uniandes-my.sharepoint.com/:w:/g/personal/j_arboleda_uniandes_edu_co/EVkbGYNm4udOvdurkA7NUOkBUI5LuveZx7XoziuEIvdZOw?e=NHfpfo](https://uniandes-my.sharepoint.com/:w:/g/personal/j_arboleda_uniandes_edu_co/EVkbGYNm4udOvdurkA7NUOkBUI5LuveZx7XoziuEIvdZOw?e=NHfpfo)
 ### Video
 [https://youtu.be/n8DNPRMqkqM](https://youtu.be/n8DNPRMqkqM)
+
+## Entregables Etapa 2
+### Código
+
+### Datos
+https://github.com/SAPRIAL/Proyecto-1-BI
+### Documento
+
+### Video
